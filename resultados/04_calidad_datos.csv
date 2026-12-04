@@ -1,0 +1,5 @@
+tipo,registro,detalle
+"correo_con_espacios_o_mayusculas","59","  MIGUEL.CARDONA97@UTP.EDU.CO "
+"correo_con_espacios_o_mayusculas","60","Daniela.lopez52@utp.edu.co"
+"posible_estudiante_duplicado","18, 60","daniela.lopez52@utp.edu.co"
+"posible_estudiante_duplicado","5, 59","miguel.cardona97@utp.edu.co"
