@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d35">
+  <title>Seguimiento de participación · Univirtual</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><div class="wrap brand"><span class="brand-mark" aria-hidden="true">U</span><span>Univirtual <span class="brand-detail">/ Seguimiento académico</span></span><span class="demo">Datos simulados</span></div></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">PARTICIPACIÓN EN EL AULA</p>
+      <h1 id="title">Cada ingreso cuenta.</h1>
+      <p class="description">Identifica a los estudiantes que llevan más de 14 días sin ingresar a un curso o que todavía no han registrado su primer acceso.</p>
+      <p class="cutoff"><span aria-hidden="true">◷</span> Fecha de corte: <time datetime="2026-11-15">15 de noviembre de 2026</time></p>
+    </section>
+    <section class="metrics" aria-label="Resumen del filtro seleccionado">
+      <article><span class="metric-label">Matrículas con inactividad</span><strong id="metric-enrollments">—</strong><span>Un registro por estudiante y curso</span></article>
+      <article><span class="metric-label">Estudiantes distintos</span><strong id="metric-students">—</strong><span>Según su identificador de origen</span></article>
+      <article><span class="metric-label">Sin primer acceso</span><strong id="metric-never">—</strong><span>En los cursos seleccionados</span></article>
+    </section>
+    <section class="panel" aria-labelledby="table-title">
+      <div class="panel-header"><div><h2 id="table-title">Estudiantes por contactar</h2><p>Filtra por curso para organizar el seguimiento.</p></div><button id="reload" type="button">Actualizar datos <span aria-hidden="true">↻</span></button></div>
+      <div class="toolbar"><label for="course">Curso<select id="course" disabled><option value="">Todos los cursos</option></select></label><p id="count">Consultando datos…</p></div>
+      <p id="status" class="status" role="status" aria-live="polite">Cargando información de los cursos…</p>
+      <div id="error" class="error" role="alert" hidden><strong>No pudimos cargar los datos.</strong><p>Revisa tu conexión y pulsa «Actualizar datos» para volver a intentarlo.</p></div>
+      <div class="table-scroll" role="region" aria-label="Tabla de estudiantes con inactividad" tabindex="0">
+        <table aria-describedby="table-note"><caption class="sr-only">Matrículas con más de 14 días sin acceso o sin primer ingreso, al 15 de noviembre de 2026.</caption><thead><tr><th scope="col">Estudiante</th><th scope="col">Correo</th><th scope="col">Curso</th><th scope="col">Último acceso</th><th scope="col" class="numeric">Días sin ingresar</th></tr></thead><tbody id="rows"></tbody></table>
+      </div>
+      <p id="empty" class="empty" hidden>No hay estudiantes con inactividad en este curso.</p>
+      <p id="table-note" class="table-note">Una persona puede aparecer en varios cursos. «Nunca ingresó» indica que no existe un último acceso; en ese caso no se calcula un número de días.</p>
+    </section>
+    <footer>Prueba técnica · Área de Sistemas Univirtual<span>Información de prueba, sin datos de personas reales.</span></footer>
+  </main>
+</body>
+</html>
